@@ -14,12 +14,6 @@ I am a student in **Computer Sciences**.
 > [Website](https://driftlang.dev/)\
 > [GitHub Organization](https://github.com/drift-language/)
 
-### IsoHotel (private)
-> A Web game engine based on isometric world creation. Create rooms, build in these, visit others & chat with other players!
-> The game is based on React client interface, TS+PIXI.js engine, C# ASP.NET+SignalR game server & future Express.js bridge server
-> between game engine and server.\
-> _Inspired by: Habbo & BitHotel_
-
 ---------
 
 ![](https://raw.githubusercontent.com/belicfr/github-stats/master/generated/overview.svg#gh-dark-mode-only)
